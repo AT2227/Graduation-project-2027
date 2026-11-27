@@ -1,0 +1,16 @@
+{
+  "data": "DP_NLOS",
+  "extra_test": [],
+  "task": "binary",
+  "epochs": 1000,
+  "runs": 10,
+  "batch_size": 16,
+  "lr": 0.0001,
+  "seed": 0,
+  "workers": 0,
+  "log_every": 50,
+  "out": "results/full",
+  "save_models": false,
+  "mean": 0.5772135034464164,
+  "std": 0.16061131829194228
+}

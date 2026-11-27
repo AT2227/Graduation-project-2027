@@ -1,0 +1,22 @@
+Classical ML, task=multi (6 classes), DP_NLOS
+
+1) Paper split (train 308 / test 38), 10 runs
+Model                 Precision         Recall             F1            ACC   train s   ms/img      KB
+LogReg           100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0      0.07    0.025       9
+SVM              100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0      0.01    0.041     166
+RandomForest     100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0      1.16    3.326    1212
+
+2) Random 5-fold CV x 10 repeats (all 384 images)
+Model                 Precision         Recall             F1            ACC
+LogReg            99.82 +-  0.4  99.82 +-  0.5  99.81 +-  0.5  99.82 +-  0.5
+SVM               99.88 +-  0.5  99.85 +-  0.7  99.85 +-  0.6  99.84 +-  0.7
+RandomForest      99.22 +-  1.1  99.17 +-  1.1  99.16 +-  1.2  99.17 +-  1.2
+
+3) Time-blocked 5-fold CV (train on earlier/later blocks, test on an unseen block)
+Model                 Precision         Recall             F1            ACC
+LogReg                    99.73          99.74          99.73          99.74
+    correct by room (0 = nobody): 0: 70/70  1: 60/60  2: 61/61  3: 65/65  4: 65/65  5: 62/63
+SVM                       99.77          99.74          99.75          99.74
+    correct by room (0 = nobody): 0: 70/70  1: 60/60  2: 61/61  3: 64/65  4: 65/65  5: 63/63
+RandomForest              99.21          99.23          99.22          99.22
+    correct by room (0 = nobody): 0: 69/70  1: 60/60  2: 60/61  3: 64/65  4: 65/65  5: 63/63

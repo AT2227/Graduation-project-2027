@@ -1,0 +1,71 @@
+[
+  {
+    "run": 1,
+    "best_val_acc": 100.0,
+    "best_epoch": 7,
+    "test": {
+      "test:DP_NLOS": {
+        "precision": 92.85714285714286,
+        "recall": 98.4375,
+        "f1": 95.36019536019535,
+        "accuracy": 97.36842105263158,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            31
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "run": 2,
+    "best_val_acc": 100.0,
+    "best_epoch": 10,
+    "test": {
+      "test:DP_NLOS": {
+        "precision": 92.85714285714286,
+        "recall": 98.4375,
+        "f1": 95.36019536019535,
+        "accuracy": 97.36842105263158,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            31
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "run": 3,
+    "best_val_acc": 100.0,
+    "best_epoch": 11,
+    "test": {
+      "test:DP_NLOS": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "accuracy": 100.0,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            32
+          ]
+        ]
+      }
+    }
+  }
+]

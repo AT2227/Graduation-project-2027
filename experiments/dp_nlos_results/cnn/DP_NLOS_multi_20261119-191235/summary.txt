@@ -1,0 +1,21 @@
+Task: multi   Trained on: DP_NLOS   Runs: 2   Epochs: 1000
+
+Test dataset           Precision          Recall        F1 Score             ACC
+DP_NLOS            94.92 +-  2.3   91.94 +-  4.7   91.88 +-  4.8   93.42 +-  3.9
+  confusion matrix summed over runs (rows = true, cols = predicted):
+    [12, 0, 0, 0, 0, 0]
+    [0, 6, 1, 0, 0, 3]
+    [0, 0, 10, 0, 0, 0]
+    [1, 0, 0, 11, 0, 0]
+    [0, 0, 0, 0, 18, 0]
+    [0, 0, 0, 0, 0, 14]
+DP_LOS             12.04 +-  8.3   19.44 +-  2.8   10.23 +-  4.2   24.36 +-  3.8
+  confusion matrix summed over runs (rows = true, cols = predicted):
+    [0, 0, 1, 0, 0, 11]
+    [0, 0, 0, 0, 0, 10]
+    [0, 0, 0, 0, 0, 10]
+    [0, 0, 0, 0, 2, 10]
+    [0, 0, 0, 0, 3, 15]
+    [0, 0, 0, 0, 0, 16]
+
+Best validation epoch: 30 +- 2

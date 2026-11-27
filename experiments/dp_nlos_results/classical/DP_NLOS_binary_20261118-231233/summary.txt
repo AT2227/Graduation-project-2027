@@ -1,0 +1,26 @@
+Classical ML, task=binary (2 classes), DP_NLOS
+
+1) Paper split (train 308 / test 38), 10 runs
+Model                 Precision         Recall             F1            ACC   train s   ms/img      KB
+Threshold rule    87.50 +-  0.0  96.88 +-  0.0  91.24 +-  0.0  94.74 +-  0.0      0.04    0.001       0
+LogReg           100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0      0.03    0.022       6
+SVM              100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0      0.01    0.034      62
+RandomForest      92.86 +-  0.0  98.44 +-  0.0  95.36 +-  0.0  97.37 +-  0.0      1.34    4.000     336
+
+2) Random 5-fold CV x 10 repeats (all 384 images)
+Model                 Precision         Recall             F1            ACC
+Threshold rule    97.94 +-  2.5  99.29 +-  1.7  98.56 +-  1.9  99.12 +-  1.2
+LogReg           100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0
+SVM              100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0 100.00 +-  0.0
+RandomForest      99.64 +-  0.8  99.24 +-  1.4  99.42 +-  1.0  99.66 +-  0.6
+
+3) Time-blocked 5-fold CV (train on earlier/later blocks, test on an unseen block)
+Model                 Precision         Recall             F1            ACC
+Threshold rule            97.95          99.52          98.71          99.22
+    correct by room (0 = nobody): 0: 70/70  1: 60/60  2: 59/61  3: 64/65  4: 65/65  5: 63/63
+LogReg                   100.00         100.00         100.00         100.00
+    correct by room (0 = nobody): 0: 70/70  1: 60/60  2: 61/61  3: 65/65  4: 65/65  5: 63/63
+SVM                      100.00         100.00         100.00         100.00
+    correct by room (0 = nobody): 0: 70/70  1: 60/60  2: 61/61  3: 65/65  4: 65/65  5: 63/63
+RandomForest              99.13          99.13          99.13          99.48
+    correct by room (0 = nobody): 0: 69/70  1: 60/60  2: 61/61  3: 64/65  4: 65/65  5: 63/63
