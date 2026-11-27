@@ -1,6 +1,6 @@
 # DP_NLOS results (dataset team)
 
-Results reported in `docs/Dataset_Documentation.pdf`, produced with `software/dataset_pipeline/`.
+Results reported in `docs/Dataset_Documentation.pdf`, produced with `datasets/dataset_pipeline/`.
 
 | File | Content |
 | --- | --- |

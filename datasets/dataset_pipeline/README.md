@@ -18,6 +18,6 @@ python classical.py --data DP_NLOS --task binary
 python analysis.py --data DP_NLOS
 ```
 
-Data: DP_NLOS from Zenodo record 8021099 (`datasets/` or https://zenodo.org/records/8021099).
+Data: DP_NLOS from Zenodo record 8021099 (`datasets/DP_NLOS_RefDataset.zip` has no labels; use https://zenodo.org/records/8021099).
 Recording tool: Espressif esp-csi, https://github.com/espressif/esp-csi.
 Needs Python 3 with numpy, pillow, matplotlib, scikit-learn, scipy, torch, torchvision.
