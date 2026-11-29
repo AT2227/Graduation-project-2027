@@ -15,9 +15,9 @@ Steps (paper §3.3):
   3. keep the 52 L-LTF subcarriers    6. stretch each window to 0-255 and save as PNG
 
 Examples (one CSV per recording part, each with its label: 0 = nobody, 1 = somebody):
-  python code/csv_to_images.py --csv day1_nobody.csv  --label 0 --out data/ours_day1
-  python code/csv_to_images.py --csv day1_walking.csv --label 1 --out data/ours_day1
-  python code/csv_to_images.py --out data/ours_day1 --split          # label files + meanStd.csv
+  python datasets/dataset_pipeline/csv_to_images.py --csv day1_nobody.csv  --label 0 --out data/ours_day1
+  python datasets/dataset_pipeline/csv_to_images.py --csv day1_walking.csv --label 1 --out data/ours_day1
+  python datasets/dataset_pipeline/csv_to_images.py --out data/ours_day1 --split          # label files + meanStd.csv
 
 Running it again with the same --out adds images after the existing ones.
 """

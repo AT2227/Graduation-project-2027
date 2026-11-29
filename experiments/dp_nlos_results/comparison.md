@@ -21,7 +21,7 @@ CNN best validation epoch: 20 ± 7  (paper reports peak validation at epoch 118 
 
 CNN confusion matrix on the NLOS test set, summed over runs (rows = true, cols = predicted): `[[55, 0, 0, 5, 0, 0], [0, 46, 1, 0, 0, 3], [0, 1, 49, 0, 0, 0], [1, 0, 3, 56, 0, 0], [0, 0, 0, 0, 90, 0], [0, 2, 0, 0, 0, 68]]`
 
-Sources: CNN ['results\\cnn\\DP_NLOS_multi_20261116-204002', 'results\\cnn\\DP_NLOS_multi_20261119-191235']
+Sources: `cnn/DP_NLOS_multi_20261116-204002` (runs 1–8) and `cnn/DP_NLOS_multi_20261119-191235` (runs 9–10)
 
 ## Comparison 2 – our task: 2 classes (nobody / somebody)
 
@@ -33,4 +33,4 @@ CNN best validation epoch: 9 ± 4  (paper reports peak validation at epoch 118 f
 
 CNN confusion matrix on the NLOS test set, summed over runs (rows = true, cols = predicted): `[[59, 1], [6, 314]]`
 
-Sources: CNN ['results\\cnn\\DP_NLOS_binary_20261118-232257', 'results\\cnn\\DP_NLOS_binary_20261119-170217']
+Sources: `cnn/DP_NLOS_binary_20261118-232257` (runs 1–7) and `cnn/DP_NLOS_binary_20261119-170217` (runs 8–10)
